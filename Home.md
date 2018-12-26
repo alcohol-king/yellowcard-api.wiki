@@ -4,3 +4,4 @@
 - [API 인증 절차](https://github.com/alcohol-king/yellowcard-api/wiki/API-%EC%9D%B8%EC%A6%9D-%EC%A0%88%EC%B0%A8)
 
 ### 술과사전
+- [술과사전 CRUD]()
