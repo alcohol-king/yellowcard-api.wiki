@@ -2,7 +2,9 @@
 ### 1) 카카오 access_token 받기
 
 1. 다음 URI로 요청해서 코드를 받아야 합니다.
-   /oauth/authorize?client_id={app_key}&redirect_uri={uri}&response_type=code
+
+   `https://kauth.kakao.com/oauth/authorize?client_id={app_key}&redirect_uri={uri}&response_type=code`
+
 2. 응답으로 /kakaologin?code={code} 이렇게 오는데, 여기서 코드를 얻고...
 3. 코드 값을 받아오면, /oauth/token으로 POST 요청을 보냅니다.
 
