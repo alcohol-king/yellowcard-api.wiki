@@ -34,7 +34,7 @@
 
 ### 2) /signin에 요청하기
 
-4. 위에서 응답으로 받아온 ~~JSON 자체를 body로 해서~~ access_token 값을 body에 담아, /signin 으로 POST 요청을 보냅니다.
+4. 위에서 응답으로 받아온 access_token 값을 body에 담아, /signin 으로 POST 요청을 보냅니다.
 
    **Request**
 
