@@ -34,11 +34,19 @@
 
 ### 2) /signin에 요청하기
 
-4. 위에서 응답으로 받아온 JSON 자체를 body로 해서, /signin/ 으로 POST 요청을 보냅니다.
+4. 위에서 응답으로 받아온 ~~JSON 자체를 body로 해서~~ access_token 값을 body에 담아, /signin 으로 POST 요청을 보냅니다.
+
+   **Request**
+
+   `{"access_token":"토큰 값"}`
 
    **Response**
 
    `{"token":"토큰 값"}`
+
+   **request 시 전송하는 access_token은 카카오의 인증 토큰이고, response 시 받아오는 token은 YellowCard의 JWT 인증 토큰입니다.**
+
+   **카카오 인증 토큰은 로그인 시에만 사용됩니다.**
    
 
 ### 3) API에서 사용하기
