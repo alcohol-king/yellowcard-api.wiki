@@ -5,3 +5,6 @@
 
 ### 술과사전
 - [술과사전 CRUD](https://github.com/alcohol-king/yellowcard-api/wiki/%EC%88%A0%EA%B3%BC%EC%82%AC%EC%A0%84-CRUD)
+
+### 음주 캘린더
+- [음주 캘린더 등록]()
